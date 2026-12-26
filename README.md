@@ -1,5 +1,7 @@
 # THE COSPLAY — my logic in a jacket
 
+*Technical name: House-style claim linter.*
+
 ![The Cosplay](the-cosplay.png)
 
 
